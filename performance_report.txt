@@ -1,0 +1,50 @@
+==================================================
+STUDENT PERFORMANCE ANALYSIS REPORT
+==================================================
+
+Student ID: 25/222
+Name: Sandra Mutegi
+Programme: MDS
+Math: 75.0
+English: 80.0
+Science: 70.0
+Average: 75.00%
+Grade: B
+Student Type: Sandra Mutegi is an AIU student.
+
+Student ID: 25/224
+Name: Carlos Ndunda
+Programme: MDS
+Math: 90.0
+English: 85.0
+Science: 88.0
+Average: 87.67%
+Grade: A
+Student Type: Carlos Ndunda qualifies for a scholarship of KES 20000.
+
+Student ID: 25/226
+Name: Paul Omboga
+Programme: MDA
+Math: 60.0
+English: 65.0
+Science: 58.0
+Average: 61.00%
+Grade: C
+Student Type: Paul Omboga is an AIU student.
+
+Student ID: 25/228
+Name: Ruth Mwimali
+Programme: MDA
+Math: 95.0
+English: 92.0
+Science: 90.0
+Average: 92.33%
+Grade: A
+Student Type: Ruth Mwimali qualifies for a scholarship of KES 20000.
+
+==================================================
+CLASS PERFORMANCE SUMMARY
+==================================================
+Highest Average: Ruth Mwimali (92.33%)
+Lowest Average: Paul Omboga (61.00%)
+Class Average: 79.00%
